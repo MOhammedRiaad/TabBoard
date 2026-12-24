@@ -60,17 +60,24 @@
                 "https://mohammedriaad.github.io/TabPlex/images/1-today.png",
                 "https://mohammedriaad.github.io/TabPlex/images/2-park-resume.png",
                 "https://mohammedriaad.github.io/TabPlex/images/3-organize-tabs.png",
+                "https://mohammedriaad.github.io/TabPlex/images/6-task-from-tabs.png",
+                "https://mohammedriaad.github.io/TabPlex/images/7-study-note.png",
                 "https://mohammedriaad.github.io/TabPlex/images/4-boards.png"
             ],
             "featureList": [
                 "Park and resume tasks with their tabs in Chrome tab groups",
                 "Organize loose tabs into tab groups, with on-device AI when available",
-                "Several boards with folders of saved tabs, tags, pinning and drag and drop",
+                "New task from tabs: draft a task from open tabs, then create, start or park it",
+                "Summarize open tabs into one study note with a link to every source",
+                "Several boards with folders of saved tabs, drag and drop and seven board switchers",
                 "Tasks with To Do, Doing and Done columns, priorities, due dates and checklists",
-                "Markdown notes, a Pomodoro focus timer and a canvas",
-                "Summarize open tabs into one study note, optionally with on-device AI",
+                "Tags and pins for tasks and notes, and tags for saved tabs",
+                "Markdown notes with on-device AI helpers to summarize, proofread and rewrite",
+                "Optional suggestions to add a new page to a parked task on the same site",
+                "Pomodoro focus timer, local insights and a canvas",
+                "Bookmarks manager, browser history and saved tab sessions",
+                "Global search, command palette and keyboard shortcuts",
                 "Export tasks and boards as Markdown or CSV, and back up everything to a file",
-                "Bookmarks manager and saved tab sessions",
                 "Local data only: no account, no servers, no tracking"
             ]
         },
@@ -114,7 +121,7 @@
                     "name": "Do I need built-in AI to use TabPlex?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "No. On-device AI is optional and runs on your computer through your browser's built-in model. Every feature still works without it."
+                        "text": "No. On-device AI is optional and runs on your computer through your browser's built-in model. Without it, Organize tabs groups by site, New task from tabs suggests a title, and Summarize open tabs makes a quick view from sentences on each page. Only the writing helpers in notes and the summaries of parked tasks need it."
                     }
                 },
                 {
@@ -241,7 +248,7 @@
             <div class="container stack">
                 <div>
                     <h2 id="features-title">Built around how you actually work</h2>
-                    <p class="section-intro">TabPlex opens in its own tab from the toolbar icon. Three things do most of
+                    <p class="section-intro">TabPlex opens in its own tab from the toolbar icon. Five things do most of
                         the work.</p>
                 </div>
 
@@ -298,13 +305,56 @@
 
                 <div class="feature">
                     <div class="feature-text">
+                        <h3 class="feature-title">Turn open tabs into a task</h3>
+                        <p>Already deep in something? Pick the tabs and TabPlex drafts the task for you: a title,
+                            a priority and next steps, written by your browser's built-in AI. Without AI, it suggests a
+                            title and you fill in the rest.</p>
+                        <ul class="points">
+                            <li>Edit everything before the task is created</li>
+                            <li>Create and start it: the open tabs move into the task's group, nothing reopens</li>
+                            <li>Or create and park it: the tabs are saved and closed for later</li>
+                        </ul>
+                    </div>
+                    <div class="shot">
+                        <picture>
+                            <source srcset="images/6-task-from-tabs-dark.png" media="(prefers-color-scheme: dark)">
+                            <img src="images/6-task-from-tabs.png" width="1280" height="800" loading="lazy" decoding="async"
+                                alt="New task from tabs: three pricing tabs drafted into a task with a title, notes, high priority and three steps">
+                        </picture>
+                    </div>
+                </div>
+
+                <div class="feature feature-flip">
+                    <div class="feature-text">
+                        <h3 class="feature-title">One study note from many tabs</h3>
+                        <p>Pick the tabs you're studying from and Summarize open tabs saves the key points of each page
+                            in one note. Pages on the same topic are combined under one heading, with a link to every
+                            source.</p>
+                        <ul class="points">
+                            <li>Reads only the tabs you pick, on sites you allow, on your device</li>
+                            <li>Rename topics, and edit, move or remove points before you save</li>
+                            <li>Without built-in AI, you get a quick view made of sentences from each page</li>
+                        </ul>
+                    </div>
+                    <div class="shot">
+                        <picture>
+                            <source srcset="images/7-study-note-dark.png" media="(prefers-color-scheme: dark)">
+                            <img src="images/7-study-note.png" width="1280" height="800" loading="lazy" decoding="async"
+                                alt="Summarize open tabs: points from three pages about DNS caching, combined by topic with numbered links to each source">
+                        </picture>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-text">
                         <h3 class="feature-title">Boards for the tabs you keep</h3>
                         <p>Save tabs into folders, search them, drag them around and pull in pages from your browser
                             history. Keep a separate board for work, home or a side project.</p>
                         <ul class="points">
-                            <li>Folders with colors, tags and pins</li>
-                            <li>Tasks in To Do, Doing and Done columns with priorities, due dates and checklists</li>
-                            <li>Command palette (Ctrl+K) to reach everything</li>
+                            <li>Colored folders, and tags on the tabs you save</li>
+                            <li>Seven ways to switch boards, from browser-style tabs to a bookshelf or a zoomed-out
+                                overview</li>
+                            <li>Copy or download a board as Markdown or CSV</li>
                         </ul>
                     </div>
                     <div class="shot">
@@ -321,43 +371,96 @@
         <section class="section section-divided" aria-labelledby="more-title">
             <div class="container">
                 <h2 id="more-title">And the rest of the workspace</h2>
-                <dl class="more">
-                    <div>
-                        <dt>Markdown notes</dt>
-                        <dd>Capture ideas next to your tasks. Link a note to a board, folder or tab.</dd>
-                    </div>
-                    <div>
-                        <dt>Study notes from tabs</dt>
-                        <dd>Pick open tabs and Summarize open tabs turns them into one combined note with a link to
-                            every source. TabPlex reads those pages only on sites you allow, on your device.</dd>
-                    </div>
-                    <div>
-                        <dt>Focus timer</dt>
-                        <dd>A Pomodoro timer that can start with a task and pause when you park it.</dd>
-                    </div>
-                    <div>
-                        <dt>Local insights</dt>
-                        <dd>See how often you switched context and how many tabs parking closed for you.</dd>
-                    </div>
-                    <div>
-                        <dt>Sessions and bookmarks</dt>
-                        <dd>Browse and organize your bookmarks, and save tab sessions to restore later. Sessions are
-                            only created when you ask.</dd>
-                    </div>
-                    <div>
-                        <dt>Canvas</dt>
-                        <dd>A whiteboard for sketching plans and diagrams beside your work.</dd>
-                    </div>
-                    <div>
-                        <dt>Export and backup</dt>
-                        <dd>Export a task or board as Markdown or CSV, or back up everything to a file. Imports are
-                            checked first, so a damaged file is rejected before anything changes.</dd>
-                    </div>
-                    <div>
-                        <dt>Light and dark</dt>
-                        <dd>Follows your system theme, or pick one yourself.</dd>
-                    </div>
-                </dl>
+                <div class="more-groups">
+                    <section class="more-group">
+                        <h3>Tasks and focus</h3>
+                        <dl class="more">
+                            <div>
+                                <dt>Task board</dt>
+                                <dd>To Do, Doing and Done columns, with priorities, due dates and checklists.
+                                    Filter by date to see what is overdue.</dd>
+                            </div>
+                            <div>
+                                <dt>Suggestions for parked tasks</dt>
+                                <dd>Open a page on the same site as a parked task's tabs, and a notification
+                                    offers to add it. Off until you turn it on.</dd>
+                            </div>
+                            <div>
+                                <dt>Focus timer</dt>
+                                <dd>A Pomodoro timer with your own work and break lengths. It can start with a
+                                    task and pause when you park it.</dd>
+                            </div>
+                            <div>
+                                <dt>Local insights</dt>
+                                <dd>See how often you switched context, how many tabs parking closed for you, and
+                                    your week at a glance.</dd>
+                            </div>
+                        </dl>
+                    </section>
+                    <section class="more-group">
+                        <h3>Notes and ideas</h3>
+                        <dl class="more">
+                            <div>
+                                <dt>Markdown notes</dt>
+                                <dd>Capture ideas next to your tasks. Link a note to a board, folder or tab.</dd>
+                            </div>
+                            <div>
+                                <dt>AI writing helpers</dt>
+                                <dd>Summarize a note, turn its to-dos into tasks, proofread it, or rewrite it. You
+                                    preview every result first. Needs your browser's built-in AI.</dd>
+                            </div>
+                            <div>
+                                <dt>Canvas</dt>
+                                <dd>A whiteboard with shapes, a pen and sticky notes for sketching plans. Save a
+                                    drawing as an image.</dd>
+                            </div>
+                        </dl>
+                    </section>
+                    <section class="more-group">
+                        <h3>Find it again</h3>
+                        <dl class="more">
+                            <div>
+                                <dt>Search and command palette</dt>
+                                <dd>Search tabs, folders, tasks, notes and sessions from the header. Press Ctrl+K
+                                    to run any command, or use keyboard shortcuts.</dd>
+                            </div>
+                            <div>
+                                <dt>Tags and pins</dt>
+                                <dd>Tag tasks, notes and saved tabs, then filter tasks and notes by tag. Pin the
+                                    tasks and notes that should stay on top.</dd>
+                            </div>
+                            <div>
+                                <dt>Sessions</dt>
+                                <dd>Save a set of tabs under a readable name and restore it later, or click Infer to
+                                    build sessions from your recent browsing. None are created until you ask.</dd>
+                            </div>
+                            <div>
+                                <dt>Bookmarks and history</dt>
+                                <dd>Search, sort, filter and edit your bookmarks, and drop pages from your browser
+                                    history into a folder.</dd>
+                            </div>
+                        </dl>
+                    </section>
+                    <section class="more-group">
+                        <h3>Yours to keep</h3>
+                        <dl class="more">
+                            <div>
+                                <dt>Export</dt>
+                                <dd>Copy or download a task as Markdown, with its checklist, its tabs and where
+                                    you left off.</dd>
+                            </div>
+                            <div>
+                                <dt>Backup and restore</dt>
+                                <dd>Save your data to a file. An import shows what it will replace first, and you
+                                    can go back to the data you had before it.</dd>
+                            </div>
+                            <div>
+                                <dt>Light and dark</dt>
+                                <dd>Follows your system theme, or pick one yourself.</dd>
+                            </div>
+                        </dl>
+                    </section>
+                </div>
             </div>
         </section>
 
@@ -405,7 +508,9 @@
                     <details>
                         <summary>Do I need built-in AI to use TabPlex?</summary>
                         <p>No. On-device AI is optional and runs on your computer through your browser's built-in
-                            model. Every feature still works without it.</p>
+                            model. Without it, Organize tabs groups by site, New task from tabs suggests a title, and
+                            Summarize open tabs makes a quick view from sentences on each page. Only the writing
+                            helpers in notes and the summaries of parked tasks need it.</p>
                     </details>
                     <details>
                         <summary>Can I use TabPlex in Google Chrome?</summary>
